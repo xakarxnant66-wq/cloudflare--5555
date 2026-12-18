@@ -74,7 +74,7 @@
 		"@cloudflare/nimbus-docs": "0.20.2",
 		"@cloudflare/vitest-plugin": "1.11.3",
 		"@cloudflare/workers-types": "5.20261210.1",
-		"@eslint/js": "9.39.4",
+		"@eslint/js": "9.39.5",
 		"@floating-ui/react": "0.27.20",
 		"@fontsource-variable/inter": "5.3.2",
 		"@fontsource-variable/jetbrains-mono": "5.3.1",
